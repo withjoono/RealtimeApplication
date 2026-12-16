@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>2026 실시간 경쟁률 | 거북스쿨</title>
+  <meta name="description" content="2026 수시·정시 실시간 경쟁률 — 정시는 2026 원서접수 마감 경쟁률을 대학·학과별로 바로 볼 수 있습니다. 2027 실시간 경쟁률은 T정시에서." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://livecompetition-rate.web.app/" />
+  <!-- Open Graph (공유 시 미리보기) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="2026 실시간 경쟁률 | 거북스쿨" />
+  <meta property="og:description" content="수시·정시 실시간 경쟁률은 이제 거북스쿨에서. 수시 → T수시, 정시 → T정시." />
+  <meta property="og:locale" content="ko_KR" />
+  <link rel="preconnect" href="https://tsusi.kr" />
+  <link rel="preconnect" href="https://tjungsi.kr" />
+  <style>
+    :root{
+      --bg1:#0f172a; --bg2:#1e293b;
+      --susi1:#10b981; --susi2:#0d9488;
+      --jungsi1:#3b82f6; --jungsi2:#6366f1;
+      --ink:#e2e8f0; --muted:#94a3b8;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+      background:radial-gradient(1200px 800px at 50% -10%,#1e293b 0%,var(--bg1) 55%);
+      color:var(--ink);
+      min-height:100dvh;
+      display:flex;flex-direction:column;align-items:center;
+      padding:clamp(20px,5vw,48px) 20px;
+      -webkit-font-smoothing:antialiased;
+    }
+    .wrap{width:100%;max-width:760px;display:flex;flex-direction:column;flex:1}
+    header{text-align:center;margin:clamp(16px,4vh,48px) 0 clamp(24px,5vh,44px)}
+    .brand{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:var(--muted);letter-spacing:.02em}
+    .brand .turtle{font-size:20px}
+    h1{margin-top:14px;font-size:clamp(24px,6vw,38px);font-weight:800;line-height:1.25;letter-spacing:-0.02em}
+    h1 .yr{background:linear-gradient(90deg,var(--susi1),var(--jungsi2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .sub{margin-top:12px;color:var(--muted);font-size:clamp(13px,3.4vw,15px);line-height:1.6}
+    .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+    @media (max-width:560px){.cards{grid-template-columns:1fr}}
+    .card{
+      position:relative;display:flex;flex-direction:column;justify-content:space-between;
+      min-height:200px;padding:26px 24px;border-radius:20px;text-decoration:none;color:#fff;
+      background:linear-gradient(150deg,var(--c1),var(--c2));
+      box-shadow:0 10px 30px -12px rgba(0,0,0,.6);
+      transition:transform .18s ease,box-shadow .18s ease;overflow:hidden;
+    }
+    .card::after{content:"";position:absolute;inset:0;background:radial-gradient(400px 200px at 100% 0,rgba(255,255,255,.18),transparent 60%);pointer-events:none}
+    .card:hover,.card:focus-visible{transform:translateY(-4px);box-shadow:0 18px 42px -14px rgba(0,0,0,.7);outline:none}
+    .card:active{transform:translateY(-1px)}
+    .card.susi{--c1:var(--susi1);--c2:var(--susi2)}
+    .card.jungsi{--c1:var(--jungsi1);--c2:var(--jungsi2)}
+    .tag{font-size:13px;font-weight:600;opacity:.9}
+    .ttl{margin-top:6px;font-size:clamp(26px,7vw,34px);font-weight:800;letter-spacing:-0.02em}
+    .desc{margin-top:10px;font-size:14px;line-height:1.55;opacity:.92;max-width:24ch}
+    .cta{margin-top:20px;display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+    .cta .arrow{transition:transform .18s ease}
+    .card:hover .cta .arrow{transform:translateX(4px)}
+    .host{margin-top:4px;font-size:12px;opacity:.75;letter-spacing:.02em}
+    footer{margin-top:auto;padding-top:36px;text-align:center;color:var(--muted);font-size:12.5px;line-height:1.7}
+    footer a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="brand"><span class="turtle">🐢</span> 거북스쿨 · GeobukSchool</span>
+      <h1><span class="yr">2026</span> 실시간 경쟁률</h1>
+      <p class="sub">실시간 경쟁률 서비스가 거북스쿨로 통합되었습니다.<br/>원하시는 전형을 선택하세요.</p>
+    </header>
+
+    <main class="cards">
+      <a class="card susi" href="https://tsusi.kr/" rel="noopener">
+        <div>
+          <div class="tag">수시 모집</div>
+          <div class="ttl">수시 경쟁률</div>
+          <div class="desc">T수시 — 실시간 수시 경쟁률 · AI 합격 예측</div>
+        </div>
+        <div>
+          <span class="cta">바로가기 <span class="arrow">→</span></span>
+          <div class="host">tsusi.kr</div>
+        </div>
+      </a>
+
+      <!-- 정시: T정시로 바로 보내지 않고 이 사이트에서 2026 정시 경쟁률을 먼저 보여 준 뒤 T정시로 안내한다 (2026-12-16) -->
+      <a class="card jungsi" href="/jungsi/">
+        <div>
+          <div class="tag">정시 모집</div>
+          <div class="ttl">정시 경쟁률</div>
+          <div class="desc">2026 정시 원서접수 마감 경쟁률 — 대학·학과별로 바로 보기</div>
+        </div>
+        <div>
+          <span class="cta">경쟁률 보기 <span class="arrow">→</span></span>
+          <div class="host">2027 실시간 경쟁률은 T정시에서</div>
+        </div>
+      </a>
+    </main>
+
+    <footer>
+      © 2026 거북스쿨 · <a href="https://www.tskool.kr/" rel="noopener">tskool.kr</a><br/>
+      수시·정시 입시 전략 분석 플랫폼
+    </footer>
+  </div>
+</body>
+</html>
