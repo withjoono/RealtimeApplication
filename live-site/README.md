@@ -11,6 +11,14 @@
 
 ## 배포
 
+**실제로 배포하는 곳은 PC의 `E:\Dev\github\Application-Rate` 다.** 그 폴더의 루트 `firebase.json` 이 `public: "landing"` 이고(로컬에서만 바뀐 상태), `landing/` 에 이 폴더의 `public/` 과 같은 파일이 들어 있다(2026-12-16 복사). 그 폴더에서:
+
+```
+firebase deploy --only hosting
+```
+
+아래는 이 저장소만 받은 경우의 방법이다.
+
 Firebase 프로젝트가 T정시(`jungsi-front`)와 다르다 — **`livecompetition-rate`**. T정시 리포에 push 해도 여기는 바뀌지 않는다.
 
 ```bash
